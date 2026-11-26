@@ -225,7 +225,7 @@
           "name": "Aparelho comprado pela internet funciona?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Aparelho mexe em osso e gengiva, então precisa de avaliação antes e de acompanhamento durante o tratamento. O Conselho Federal de Odontologia alerta para os riscos de aparelhos vendidos sem esse cuidado."
+            "text": "Aparelho mexe em osso e gengiva, então precisa de avaliação antes e de acompanhamento durante o tratamento."
           }
         },
         {
@@ -281,9 +281,15 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@300;400;500;600&display=swap">
+<link rel="preload" as="image" type="image/webp" imagesrcset="hero-480.webp 480w, hero-720.webp 720w, hero-927.webp 927w" imagesizes="(max-width:860px) min(420px,90vw), 440px" fetchpriority="high">
+<link rel="preload" href="fontes/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Fontes do manual servidas pelo próprio site (25/11/2026): mesmas Bodoni Moda e Manrope do Google Fonts,
+   sem a ida a outro servidor antes de mostrar a página (era o que mais atrasava o carregamento no celular). */
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:400 500;font-display:swap;src:url("fontes/bodoni-moda.woff2") format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:400;font-display:swap;src:url("fontes/bodoni-moda-italico.woff2") format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:300 600;font-display:swap;src:url("fontes/manrope.woff2") format("woff2")}
+</style>
 <style>
 /* Layout: consultório de alto padrão — navy profundo + porcelana + champanhe; editorial, muito respiro, fotos em molduras altas */
 :root{
@@ -370,6 +376,7 @@ nav.links a:hover{color:var(--fg)}
 /* Photo frames */
 .hero .frame{max-height:480px}
 .frame{position:relative;width:100%;aspect-ratio:4/5;max-width:100%;border-radius:2px;overflow:hidden;background:var(--surface)}
+.frame picture{display:contents}
 .frame img{width:100%;height:100%;object-fit:cover;display:block}
 
 /* Sections */
@@ -508,13 +515,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   footer{padding-bottom:88px}
 }
 </style>
+</head>
+<body>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="Início">
       <picture>
+        <source srcset="marca/horizontal-negativo.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="marca/horizontal-negativo.png" media="(prefers-color-scheme: dark)">
-        <img src="marca/horizontal-principal.png" alt="Izabella Brunoro, cirurgiã-dentista, CRO-ES 12337" width="600" height="234" fetchpriority="high">
+        <source srcset="marca/horizontal-principal.webp" type="image/webp">
+        <img src="marca/horizontal-principal.png" alt="Izabella Brunoro, cirurgiã-dentista, CRO-ES 12337" width="600" height="234">
       </picture>
     </a>
     <nav class="links" aria-label="Seções">
@@ -545,7 +556,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         </div>
       </div>
       <figure class="frame" style="margin:0">
-        <img src="hero.jpg" alt="Dra. Izabella Brunoro sorrindo, de blazer marrom, ao lado de uma janela" width="927" height="1402" style="object-position:50% 18%">
+        <picture><source type="image/webp" srcset="hero-480.webp 480w, hero-720.webp 720w, hero-927.webp 927w" sizes="(max-width:860px) min(420px,90vw), 440px"><img src="hero.jpg" alt="Dra. Izabella Brunoro sorrindo, de blazer marrom, ao lado da cortina clara de uma janela" width="927" height="1402" fetchpriority="high" style="object-position:50% 18%"></picture>
       </figure>
     </div>
   </section>
@@ -581,7 +592,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <section class="about" id="sobre">
     <div class="wrap">
       <figure class="frame" style="margin:0">
-        <img src="sobre.jpg" alt="Dra. Izabella Brunoro sorrindo, de camisa branca e óculos" loading="lazy" width="841" height="1402" style="object-position:50% 20%">
+        <picture><source type="image/webp" srcset="sobre-480.webp 480w, sobre-841.webp 841w" sizes="(max-width:860px) min(380px,90vw), 420px"><img src="sobre.jpg" alt="Dra. Izabella Brunoro sorrindo, de camisa branca e óculos de armação clara" loading="lazy" width="841" height="1402" style="object-position:50% 20%"></picture>
       </figure>
       <div class="about-text">
         <p class="eyebrow">Sobre mim</p>
@@ -606,7 +617,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <p class="tx-lede">Cada plano começa por uma avaliação completa. Na ortodontia, aparelho fixo ou alinhadores transparentes são indicados conforme o seu caso e a sua rotina. Nas crianças, a ortopedia funcional dos maxilares acompanha o crescimento desde cedo.</p>
         </div>
         <figure class="frame" style="margin:0">
-          <img src="ortodontia.jpg" alt="Dra. Izabella Brunoro à mesa com modelo ortodôntico, alinhador transparente e livros de ortodontia" loading="lazy" width="966" height="1394" style="object-position:50% 0%">
+          <picture><source type="image/webp" srcset="ortodontia-480.webp 480w, ortodontia-966.webp 966w" sizes="(max-width:860px) min(400px,90vw), 400px"><img src="ortodontia.jpg" alt="Dra. Izabella Brunoro à mesa com modelo de arcada com aparelho fixo, alinhador transparente, fotos de sorrisos e livros de ortodontia" loading="lazy" width="966" height="1394" style="object-position:50% 0%"></picture>
         </figure>
       </div>
       <div class="tx">
@@ -647,7 +658,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <details><summary>Tenho medo de dentista. Como é o atendimento?</summary>
           <p>Eu explico cada passo antes de fazer: o que vem, por que vem e o que você pode sentir. Se sentir, me fala. Se você sente, é isso que importa, e eu vou acreditar em você.</p></details>
         <details><summary>Aparelho comprado pela internet funciona?</summary>
-          <p>Aparelho mexe em osso e gengiva, então precisa de avaliação antes e de acompanhamento durante o tratamento. O Conselho Federal de Odontologia alerta para os riscos de aparelhos vendidos sem esse cuidado.</p></details>
+          <p>Aparelho mexe em osso e gengiva, então precisa de avaliação antes e de acompanhamento durante o tratamento.</p></details>
         <details><summary>Qual a diferença entre ortodontia e ortopedia funcional dos maxilares?</summary>
           <p>A ortodontia move os dentes para o lugar certo. A ortopedia funcional trabalha nos ossos da face enquanto a criança ainda está crescendo, guiando o desenvolvimento da maxila e da mandíbula. Muitas vezes uma prepara o caminho para a outra.</p></details>
         <details><summary>Com que idade a criança pode começar a ortopedia funcional?</summary>
@@ -672,7 +683,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <h2><em>Dois consultórios</em> na Grande Vitória.</h2>
         </div>
         <figure class="frame" style="margin:0">
-          <img src="consultorio.jpg" alt="Dra. Izabella Brunoro de jaleco azul, ao lado da cadeira odontológica" loading="lazy" width="1535" height="1025" style="object-position:70% 30%">
+          <picture><source type="image/webp" srcset="consultorio-640.webp 640w, consultorio-1024.webp 1024w, consultorio-1535.webp 1535w" sizes="(max-width:860px) 90vw, 600px"><img src="consultorio.jpg" alt="Dra. Izabella Brunoro de jaleco e touca azuis, apoiada na cadeira odontológica do consultório" loading="lazy" width="1535" height="1025" style="object-position:70% 30%"></picture>
         </figure>
       </div>
       <div class="locs">
@@ -775,5 +786,5 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   });
 })();
 </script>
-
+</body>
 </html>
