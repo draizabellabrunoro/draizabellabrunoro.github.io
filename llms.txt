@@ -10,6 +10,8 @@
 
 ## Páginas
 - [Página inicial](https://draizabellabrunoro.github.io/): tratamentos, primeira consulta, dúvidas frequentes e agendamento
+- [Dentista em Vitória](https://draizabellabrunoro.github.io/dentista-em-vitoria/): consultório em Santa Lúcia (Zucoloto Odontologia), quintas das 9h às 18h, WhatsApp (27) 98834-8448
+- [Dentista em Vila Velha](https://draizabellabrunoro.github.io/dentista-em-vila-velha/): consultório na Praia de Itaparica (Clínica Odonto Center Itaparica), segunda a quarta das 8h30 às 18h e sexta das 8h30 às 17h, WhatsApp (27) 99516-8307
 - [Ortodontia](https://draizabellabrunoro.github.io/ortodontia/): aparelho fixo e alinhador transparente, adulto e criança, contenção
 - [Ortopedia funcional dos maxilares](https://draizabellabrunoro.github.io/ortopedia-funcional-dos-maxilares/): avaliação da mordida aos 7 anos e crescimento da face
 - [Clareamento dental](https://draizabellabrunoro.github.io/clareamento-dental/): caseiro supervisionado ou no consultório, sensibilidade e manutenção
